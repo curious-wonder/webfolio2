@@ -1,0 +1,55 @@
+/* ...existing code... */
+body {
+  margin: 0;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background: url(https://img.freepik.com/free-photo/anime-moon-landscape_23-2151645871.jpg?semt=ais_hybrid&w=740&q=80);
+  color: #e0e0e0;
+}
+
+.page img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+/* SPA page visibility */
+.page { display: none; padding: 28px; min-height: calc(100vh - 80px); }
+.page.active { display: block; }
+
+/* header + nav */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: rgba(0,0,0,0.35);
+  z-index: 1000;
+}
+
+main { padding-top: 72px; } /* space for fixed header */
+
+.nav a {
+  color: #fff;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+.nav a:hover { opacity: 0.9; }
+
+/* contact icon + button */
+.contact-section { display:flex; gap:10px; align-items:center; }
+.social-icon i {
+  font-size: 20px;
+  color: #c1acac;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all .18s ease;
+}
+.social-icon i:hover { color:#fff; transform: translateY(-3px); }
+
+/* keep existing .butContact styles but ensure it triggers routing */
+.butContact { cursor:pointer; }
+
+/* ...existing code... */
