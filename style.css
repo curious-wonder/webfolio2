@@ -1,55 +1,93 @@
-/* ...existing code... */
+
 body {
-  margin: 0;
-  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  background: url(https://img.freepik.com/free-photo/anime-moon-landscape_23-2151645871.jpg?semt=ais_hybrid&w=740&q=80);
-  color: #e0e0e0;
+    background-image: url(https://a-static.besthdwallpaper.com/anime-sunrise-background-art-wallpaper-1920x1200-94301_6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
 }
 
+/* ...existing code... */
+
+/* Page visibility */
+.page {
+  display: none;
+  padding: 28px;
+  min-height: calc(100vh - 80px);
+}
+
+.page.active {
+  display: block;
+}
+
+/* Image styling */
 .page img {
-  max-width: 100%;
+  max-width: 300px;
   height: auto;
-  border-radius: 12px;
-  margin-top: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: block;
+  margin: 16px auto;
 }
 
-/* SPA page visibility */
-.page { display: none; padding: 28px; min-height: calc(100vh - 80px); }
-.page.active { display: block; }
+.page img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
 
-/* header + nav */
+/* Header */
 .header {
   position: fixed;
-  top: 0; left: 0; right: 0;
+  top: 0;
+  left: 0;
+  right: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 12px 20px;
-  background: rgba(0,0,0,0.35);
+  background: rgba(0, 0, 0, 0.35);
   z-index: 1000;
 }
 
-main { padding-top: 72px; } /* space for fixed header */
+main {
+  padding-top: 72px;
+}
 
 .nav a {
   color: #fff;
   padding: 8px 12px;
   text-decoration: none;
+  display: inline-block;
+  transition: opacity 0.3s ease;
 }
-.nav a:hover { opacity: 0.9; }
 
-/* contact icon + button */
-.contact-section { display:flex; gap:10px; align-items:center; }
+.nav a:hover {
+  opacity: 0.8;
+}
+
+.contact-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
 .social-icon i {
   font-size: 20px;
   color: #c1acac;
   padding: 8px;
   border-radius: 8px;
-  transition: all .18s ease;
+  transition: all 0.18s ease;
+  cursor: pointer;
 }
-.social-icon i:hover { color:#fff; transform: translateY(-3px); }
 
-/* keep existing .butContact styles but ensure it triggers routing */
-.butContact { cursor:pointer; }
+.social-icon i:hover {
+  color: #fff;
+  transform: translateY(-3px);
+}
 
 /* ...existing code... */

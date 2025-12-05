@@ -1,59 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webfolio2</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-   <h1>Welcome and Nice to Meet You!</h1>
-   
-    <div class="header">
-        <h1>Athena Pascua</h1>
-        <h3>Certified Life Wonderer</h3>
+  <header class="header">
+    <nav class="nav">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#about" data-route="about">About</a>
+      <a href="#contact" data-route="contact">Contact</a>
+    </nav>
+    <div class="contact-section">
+      <a href="#contact" data-route="contact" class="social-icon">
+        <i class="fa-regular fa-envelope"></i>
+      </a>
+      <!-- <button class="butContact" data-route="contact">Contact Me</button> -->
     </div>
+  </header>
 
-    <img src="https://image.myanimelist.net/ui/5LYzTBVoS196gvYvw3zjwKCuShTfXgnoHtREFEm0xoI" alt="Athena Pascua" class="profile-image">
-
-<!---- portfolio begins ---->
-    <div class="portfolio-section">
-        <h2>Portfolio</h2>
-    </div>
-
-    <div id="one">
-        <h2>2025 Memorables</h2>
+  <main id="app">
+    <section id="home" class="page active">
+      <h1>Welcome to my webfolio!</h1>
+      <img src="https://media.tenor.com/DBcVKLog4qUAAAAM/sasaki-to-miyano-sasaki-and-miyano.gif" alt="home anime gif">
+      <div id="one">
+        <h3>2025 Memorables</h3>
         <ul>
-            <li>Cut ties with former childhood possessive best friend</li>
-            <li>Questioning my many areas of life</li>
-            <li>Reading a healing book</li>
-            <li>Finally liking same character with a best friend</li>
-            <li>Seeing besties for Christmas and exchanging presents</li>
-            <li>Incoming New Years Party</li>
+          <li>Cut ties with former childhood possessive best friend</li>
+          <li>Questioning my many areas of life</li>
+          <li>Reading a healing book</li>
+          <li>Finally liking same character with a best friend</li>
+          <li>Seeing besties for Christmas and exchanging presents</li>
+          <li>Incoming New Years Party</li>
         </ul>
-    </div>
+      </div>
+    </section>
 
-    <div id="two">
-        <h2>2025 Watched YouTubers/Podcasters</h2>
-        <img src="images/cd.JPG" alt="listen">
-        <img src="images/cory.jpg" alt="listen">
-        <img src="images/fear.JPG" alt="listen">
-    </div>
+    <section id="about" class="page">
+      
+    </section>
 
-    <div id="three">
-        <h2>Favorite Holidays</h2>
-        <img src="images/IMG_9070.jpg" alt="item">
-        <img src="images/IMG_9072.jpg" alt="item">
-        <img src="images/IMG_9073.jpg" alt="item">
-    </div>
+    <section id="contact" class="page">
+      <h1>Contact</h1>
+      <img src="https://via.placeholder.com/300x200?text=Contact+Image" alt="Contact" />
+      <p>Email: your-email@example.com</p>
+      <p>LinkedIn: <a href="#">Your Profile</a></p>
+    </section>
+  </main>
 
-    <div id="four">
-        <h2>Characters I Relate to</h2>
-        <p>Yes, Abusive or/and Absent "Father" Behavior</p>
-        <img src="images/zuko.jpg" alt="Character">
-        <img src="images/maki.jpg" alt="Character">
-    </div>
-<!---- Portfolio Ends ---->
+  <script src="spa.js" defer></script>
 </body>
 </html>

@@ -1,25 +1,38 @@
-const links = document.querySelectorAll('nav a[data-route]');
+const links = document.querySelectorAll('[data-route]');
 const pages = document.querySelectorAll('.page');
 
 function showPage(id, push = true) {
-  pages.forEach(p => p.classList.toggle('active', p.id === id));
-  document.title = id[0].toUpperCase() + id.slice(1);
-  if (push) history.pushState({page:id}, '', `#${id}`);
+  // Hide all pages
+  pages.forEach(p => p.classList.remove('active'));
+  
+  // Show target page
+  const targetPage = document.getElementById(id);
+  if (targetPage) {
+    targetPage.classList.add('active');
+  }
+  
+  // Update title
+  document.title = id.charAt(0).toUpperCase() + id.slice(1) + ' - Portfolio';
+  
+  // Update URL
+  if (push) history.pushState({page: id}, '', `#${id}`);
 }
 
-links.forEach(a => {
-  a.addEventListener('click', e => {
+// Click handlers for all routing links
+links.forEach(el => {
+  el.addEventListener('click', e => {
     e.preventDefault();
-    showPage(a.dataset.route);
+    const route = el.getAttribute('data-route');
+    if (route) showPage(route);
   });
 });
 
-// handle back/forward
+// Handle browser back/forward
 window.addEventListener('popstate', () => {
-  const hash = location.hash.replace('#','') || 'home';
+  const hash = location.hash.replace('#', '') || 'home';
   showPage(hash, false);
 });
 
-// initial load
-const initial = location.hash.replace('#','') || 'home';
-showPage(initial, false);
+// Load initial page
+const initialPage = location.hash.replace('#', '') || 'home';
+showPage(initialPage, false);
